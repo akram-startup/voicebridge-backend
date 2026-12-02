@@ -1,0 +1,17 @@
+{
+  "name": "voicebridge-backend",
+  "version": "1.0.0",
+  "description": "VoiceBridge Backend - FastAPI + LangGraph Agent",
+  "private": true,
+  "scripts": {
+    "dev": "uvicorn api_routes:app --host 0.0.0.0 --port 8000 --reload",
+    "start": "uvicorn api_routes:app --host 0.0.0.0 --port 8000",
+    "test": "pytest",
+    "lint": "ruff check . && black --check .",
+    "format": "ruff check --fix . && black .",
+    "migrate": "alembic upgrade head",
+    "migrate:create": "alembic revision --autogenerate -m",
+    "db:seed": "python seed_db.py"
+  },
+  "devDependencies": {}
+}
